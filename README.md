@@ -119,6 +119,7 @@ Platforms for writing, content management, and publishing.
 - [Obsidian](https://obsidian.md) — Local-first Markdown knowledge management.  
 - [QuillBot](https://quillbot.com) — Paraphrasing and writing assistance tools.  
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) — Long-form writing and drafting software.  
+- [Sofia](https://www.sofia-post.com/en) — Draft captions from photos and schedule approved posts through WhatsApp.
 - [Substack](https://substack.com) — Newsletter publishing and subscription platform.  
 - [Typefully](https://typefully.com) — Compose and schedule Twitter/X threads.  
 - [Ulysses](https://ulysses.app) — Distraction-free writing app for Apple platforms.  
